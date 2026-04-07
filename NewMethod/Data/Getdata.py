@@ -4,9 +4,9 @@ import numpy as np
 import requests
 import datetime as dt
 
+# creates a dataframe, the index represents a company
 
-
-headers = {"User-Agent": "theinatormethod@gmail.com"}
+headers = {"User-Agent": "email@gmail.com"}
 
 
 # get all companies data

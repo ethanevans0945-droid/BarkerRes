@@ -1,0 +1,16 @@
+finish the value investment model 
+incorporate selling into the vi model
+combine graphs so that comparison can be made
+look at the range of both functions
+make a list of assumptions that weve made and slowly break them down
+
+
+get a better data set 
+
+list of assumptions
+always stock avalable to buy 
+small sample size of companies 
+vi doesnt sell, only holds
+
+
+modify vi function to not include what will happen, 
